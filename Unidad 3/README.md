@@ -40,6 +40,7 @@ La app Android va retrasada unos dos sprints. Entre el 4 y el 16 de noviembre no
 
 - [Android](<Android/README.md>): lo que tiene la app del cliente y del proveedor, cómo está hecha y qué falta.
 - [Incidentes de Android](<Android/Incidentes.md>)
+- [Patrones de diseño de Android](<Android/Patrones de diseño.md>): MVVM, Repository, Observer, Singleton con Hilt y Chain of Responsibility, con su justificación.
 - [Front](<Front/README.md>): landing, sesión por rol, registro de proveedores y panel de administración.
 - [Back](<Back/README.md>): módulos de la API, cómo se levanta y qué falta.
 - [Incidentes del back](<Back/Incidentes.md>)
