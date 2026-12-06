@@ -1,0 +1,9 @@
+# Unidad 4 · Pruebas y liberación
+
+Documentos de pruebas y liberación de Fixora, separados por área. Cada uno también vive en el repositorio de su área, en `docs/pruebas/`.
+
+| Área | Documento | Responsable |
+| --- | --- | --- |
+| Android | [Casos de prueba](Android/Casos%20de%20prueba.md) | Misael Trejo Pérez |
+| Front | Pendiente | María Fernanda De la Cruz González y Juan Víctor Solís Hernández |
+| Back | Pendiente | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
