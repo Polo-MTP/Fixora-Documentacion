@@ -49,6 +49,7 @@ Configurado en cada repositorio con *rulesets* de GitHub (Settings → Rules):
 | --- | :---: | :---: |
 | Pull request obligatorio con 1 aprobación | Sí | Sí |
 | Revisión «Formato de PR y commits» en verde | Sí | Sí |
+| Revisión «Pruebas, lint y compilación» en verde (solo Android) | Sí | Sí |
 | Unir solo con squash | Sí | Sí |
 | Prohibido el push forzado | Sí | Sí |
 | Prohibido borrar la rama | Sí | Sí |
