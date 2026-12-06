@@ -5,5 +5,6 @@ Documentos de pruebas y liberación de Fixora, separados por área. Cada uno tam
 | Área | Documento | Responsable |
 | --- | --- | --- |
 | Android | [Casos de prueba](Android/Casos%20de%20prueba.md) | Misael Trejo Pérez |
+| Android | [Integración continua](Android/Integraci%C3%B3n%20continua.md) | Misael Trejo Pérez |
 | Front | Pendiente | María Fernanda De la Cruz González y Juan Víctor Solís Hernández |
 | Back | Pendiente | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
