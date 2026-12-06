@@ -10,5 +10,6 @@ Documentos de pruebas y liberación de Fixora, separados por área. Cada uno tam
 | Android | [Registro de defectos](Android/Registro%20de%20defectos.md) | Misael Trejo Pérez |
 | Android | [Proceso de liberación](Android/Proceso%20de%20liberaci%C3%B3n.md) | Misael Trejo Pérez |
 | Android | [Changelog](Android/Changelog.md) | Misael Trejo Pérez |
+| Android | [Manual de usuario](Android/Manual%20de%20usuario.md) | Misael Trejo Pérez |
 | Front | Pendiente | María Fernanda De la Cruz González y Juan Víctor Solís Hernández |
 | Back | Pendiente | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
