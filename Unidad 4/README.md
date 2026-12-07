@@ -14,3 +14,5 @@ Documentos de pruebas y liberación de Fixora, separados por área. Cada uno tam
 | Android | [Manual de usuario](Android/Manual%20de%20usuario.md) | Misael Trejo Pérez |
 | Front | Pendiente | María Fernanda De la Cruz González y Juan Víctor Solís Hernández |
 | Back | Pendiente | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
+
+La [documentación de frontend de Fernanda](Front/Fernanda/README.md) incluye sus tickets, el manual complementario, los casos de prueba con capturas reales y las pruebas de seguridad con corte al 7 de diciembre de 2026. Sus apartados ya se incorporaron al manual compartido, que permanece sin imágenes. Las capturas se obtuvieron con el frontend real y respuestas locales simuladas; la integración con la API real continúa pendiente.
