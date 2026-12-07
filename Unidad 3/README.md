@@ -42,6 +42,7 @@ La app Android va retrasada unos dos sprints. Entre el 4 y el 16 de noviembre no
 - [Incidentes de Android](<Android/Incidentes.md>)
 - [Patrones de diseño de Android](<Android/Patrones de diseño.md>): MVVM, Repository, Observer, Singleton con Hilt y Chain of Responsibility, con su justificación.
 - [Políticas de pull request](<Políticas de pull request.md>): plantilla, checklist de revisión, aprobación, protección de ramas, revisiones automáticas y resolución de conflictos, para los tres repositorios.
+- [Metodología y riesgos por sprint](<Metodología y riesgos por sprint.md>): roles, ceremonias y definición de terminado de Scrum, avance de cada sprint y sus riesgos con probabilidad, impacto y mitigación.
 - [Front](<Front/README.md>): landing, sesión por rol, registro de proveedores y panel de administración.
 - [Back](<Back/README.md>): módulos de la API, cómo se levanta y qué falta.
 - [Incidentes del back](<Back/Incidentes.md>)
