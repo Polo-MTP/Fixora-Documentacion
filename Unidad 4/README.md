@@ -5,6 +5,7 @@ Documentos de pruebas y liberación de Fixora, separados por área. Cada uno tam
 | Área | Documento | Responsable |
 | --- | --- | --- |
 | Android | [Casos de prueba](Android/Casos%20de%20prueba.md) | Misael Trejo Pérez |
+| Android | [Pruebas E2E](Android/Pruebas%20E2E.md) | Misael Trejo Pérez |
 | Android | [Integración continua](Android/Integraci%C3%B3n%20continua.md) | Misael Trejo Pérez |
 | Android | [Cobertura de las pruebas](Android/Cobertura.md) | Misael Trejo Pérez |
 | Android | [Registro de defectos](Android/Registro%20de%20defectos.md) | Misael Trejo Pérez |
