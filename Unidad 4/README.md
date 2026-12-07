@@ -1,6 +1,6 @@
 # Unidad 4 · Pruebas y liberación
 
-Documentos de pruebas y liberación de Fixora, separados por área. Cada uno también vive en el repositorio de su área, en `docs/pruebas/`.
+Documentos de pruebas y liberación de Fixora, separados por área. Cada uno también vive en el repositorio de su área: en `docs/pruebas/` de Fixora-Android y en `docs/testing/` de Fixora-Api, donde también están las evidencias de las ejecuciones.
 
 | Área | Documento | Responsable |
 | --- | --- | --- |
@@ -13,4 +13,7 @@ Documentos de pruebas y liberación de Fixora, separados por área. Cada uno tam
 | Android | [Changelog](Android/Changelog.md) | Misael Trejo Pérez |
 | Android | [Manual de usuario](Android/Manual%20de%20usuario.md) | Misael Trejo Pérez |
 | Front | Pendiente | María Fernanda De la Cruz González y Juan Víctor Solís Hernández |
-| Back | Pendiente | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
+| Back | [Plan de pruebas](Back/Plan%20de%20pruebas.md) | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
+| Back | [Casos de prueba](Back/Casos%20de%20prueba.md) | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
+| Back | [Pruebas de seguridad](Back/Pruebas%20de%20seguridad.md) | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
+| Back | [Reporte de ejecución](Back/Reporte%20de%20ejecuci%C3%B3n.md) | Jesús Alberto Ramírez González y Leonardo Antonio Méndez López |
